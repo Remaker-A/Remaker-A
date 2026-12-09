@@ -1,7 +1,7 @@
 # Reflect：让 Agent 从过去的会话中学到值得保留的经验
 
 **DeepSeek Harness 会话复盘插件｜个人项目 · 2026.08**  
-我独立负责这个插件的产品设计与开发，借助 DeepSeek 辅助编码。实现位于 DeepSeek Harness 的[个人 fork · reflect 分支](https://github.com/Remaker-A/deepseek-harness/tree/reflect)，可以直接看[完整提交](https://github.com/Remaker-A/deepseek-harness/commit/af9d07056c9876c8890a93070dde5e79a9483ae6)。
+我基于 DeepSeek Harness 的公开扩展 API，独立设计并开发了 Reflect 会话复盘插件。用户可以让 Agent 按反馈重新总结，并逐条决定哪些经验写成 Skill。实现位于 DeepSeek Harness 的[个人 fork · reflect 分支](https://github.com/Remaker-A/deepseek-harness/tree/reflect)，可以直接看[完整提交](https://github.com/Remaker-A/deepseek-harness/commit/af9d07056c9876c8890a93070dde5e79a9483ae6)。
 
 做 Agent Evolution 时，我关心的是：一个 Agent 已经成功做过一件事，或者已经被人纠正过一次，下一次能不能用上这段经验？Reflect 是我为这个问题做的一个插件。设计时最难取舍的是谁来决定什么值得记住：模型能从历史里找线索，却也可能把一次任务的特例写成以后都要遵守的规则。
 
